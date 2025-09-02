@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/parking-react/static/css/main.f8ce45cb.css",
+    "main.js": "/parking-react/static/js/main.6faddf7d.js",
+    "static/js/453.216414b1.chunk.js": "/parking-react/static/js/453.216414b1.chunk.js",
+    "static/media/AppPreview.png": "/parking-react/static/media/AppPreview.a9917406b59c7d55fbe3.png",
+    "static/media/ParkingPay.png": "/parking-react/static/media/ParkingPay.5493be08d60dd7bc5fb5.png",
+    "static/media/Img4.png": "/parking-react/static/media/Img4.9b7b4194afebb8505ae8.png",
+    "static/media/Img1.png": "/parking-react/static/media/Img1.0217718ce99e815ad9e8.png",
+    "static/media/Img5.png": "/parking-react/static/media/Img5.644573aa57d6153a0430.png",
+    "static/media/Img3.png": "/parking-react/static/media/Img3.1d1c8add084dd851535c.png",
+    "static/media/Img6.png": "/parking-react/static/media/Img6.c4bd347e0127deb0673d.png",
+    "static/media/ParkingPriceBackground.png": "/parking-react/static/media/ParkingPriceBackground.483476e0d81870cc76bd.png",
+    "static/media/Img2.png": "/parking-react/static/media/Img2.00f1106ddde4979273d2.png",
+    "static/media/logo.png": "/parking-react/static/media/logo.3bf9d0c9565f4e32768a.png",
+    "static/media/eDniproLogo.png": "/parking-react/static/media/eDniproLogo.d7274babbf524d414d2d.png",
+    "static/media/DniproCity-Regular.eot": "/parking-react/static/media/DniproCity-Regular.973290da9ca326d5de43.eot",
+    "static/media/DniproCity-Bold.eot": "/parking-react/static/media/DniproCity-Bold.53fefd78e919b7e80df7.eot",
+    "static/media/DniproCity-Regular.ttf": "/parking-react/static/media/DniproCity-Regular.18a526375a8c935d06e0.ttf",
+    "static/media/DniproCity-Bold.ttf": "/parking-react/static/media/DniproCity-Bold.6451a718e7752e2e57ce.ttf",
+    "static/media/DniproCity-Bold.woff": "/parking-react/static/media/DniproCity-Bold.e54bb3e74e824b3a55ac.woff",
+    "static/media/DniproCity-Regular.woff": "/parking-react/static/media/DniproCity-Regular.eb816a467139f88ac4d1.woff",
+    "index.html": "/parking-react/index.html",
+    "main.f8ce45cb.css.map": "/parking-react/static/css/main.f8ce45cb.css.map",
+    "main.6faddf7d.js.map": "/parking-react/static/js/main.6faddf7d.js.map",
+    "453.216414b1.chunk.js.map": "/parking-react/static/js/453.216414b1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8ce45cb.css",
+    "static/js/main.6faddf7d.js"
+  ]
+}
