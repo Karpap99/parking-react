@@ -19,3 +19,44 @@
     font-size: 24px;
     margin: 0;
 }
+
+@media (max-width: 425px) {
+    .function-card{
+        flex-direction: row;
+        height: auto;
+        width: 227px;
+        border-radius: 5px;
+        gap: 10px;
+        padding: 5px;
+        justify-content: start;
+    }
+
+    .function-card:nth-child(odd) {
+        margin-left: 10%;   
+    }
+
+    .function-card:nth-child(even) {
+        margin-right: 10%;   
+    }
+
+    .function-card-image{
+        position: absolute;
+        height: 100px;
+        width: 100px;
+        transform: translateX(-25%) translateY(-25%);
+    }
+
+    .function-card-image-wrapper{
+        position: relative;
+        height: 50px;
+        width: 50px;
+    }
+
+
+    .function-card p{
+        text-align: right;
+        width: 100%;
+    }
+
+    
+}

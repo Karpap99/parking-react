@@ -1,0 +1,80 @@
+.app-install{
+    position: relative;
+    display: flex;
+    margin: auto;
+    margin-top: 100px;
+    width: 100%;
+    justify-content:space-between;
+}
+
+@media (min-width: 1440px) {
+    .app-install{
+    width: 1440px;
+}
+}
+
+.app-install-context{
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    margin: 5px;
+}
+
+.app-install-preview{
+    width: 500px;
+    padding-top: 50px;
+}
+
+
+.app-install-header{
+    font-size: 48px;
+    margin: 25px 5px 5px 5px;
+}
+
+.app-install-description{
+    margin: 5px;
+}
+
+.app-install-buttons{
+    display: flex;
+    gap:20px;
+    margin-top: 50px;
+}
+.app-install-button{
+    width: 156px;
+}
+
+.app-install-button:hover{
+    cursor: pointer;
+}
+
+@media (max-width:425px) {
+    .app-install{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 0;
+    }
+    
+.app-install-preview{
+    width: 90%;
+    padding-top: 20px;
+}
+
+.app-install-header{
+    margin: 0;
+    text-align: center;
+
+}
+
+.app-install-description{
+     text-align: start
+}
+
+.app-install-context{
+    justify-content: center;
+    align-items: center;
+}
+
+
+}

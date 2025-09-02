@@ -43,3 +43,44 @@
     width: 320px;
     border-radius: 0 0 25px 25px;
 }
+
+.zonecard-hours{
+    display: none;
+}
+
+
+
+@media (max-width: 425px) {
+    .zonecard-underline, .zonecard-back-image{
+        display: none
+    }
+
+    .zonecard{
+        display: flex;
+        flex-direction: row;
+        background-color: transparent;
+        box-shadow: none;
+        padding:0;
+    }
+    .zonecard-hours{
+        display: inherit;
+        margin: 0;
+    }
+
+    .zonecard h3{
+        font-size: 95px;
+        line-height: inherit;
+    }
+
+    .zonecard p{
+    font-size: 13px;
+    line-height: 15px;
+    font-weight: 700;
+    text-align: center;
+    }
+
+    .zonecard h4{
+    font-size: 22px;
+    margin: 5px;
+}
+}

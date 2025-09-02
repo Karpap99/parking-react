@@ -176,7 +176,7 @@ export const MapZones = () => {
     if(isLoaded){
         return(
             <div className='map'>
-                <h2 style={{textAlign: "right"}}>Паркувальні <br/>Зони на Мапі</h2>
+                <h2 className='map-header'>Паркувальні <br/>Зони на Мапі</h2>
                 <div className="map-container">
                     <GoogleMap
                         mapContainerStyle={{height:"100%", width:"100%", "borderRadius":"25px"}}
@@ -200,6 +200,10 @@ export const MapZones = () => {
                         ))}
                     </GoogleMap>
                 </div>
+                <div className='map-undertext'>
+                  Подивіться розташування паркувальних зон поряд з вами на карті
+                </div>
+                
             </div>       
         )
     }

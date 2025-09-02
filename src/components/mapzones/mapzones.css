@@ -1,9 +1,10 @@
 
-.map{
-    min-width: 1240px;
+.map {
+    width: 90%;
     max-width: 1440px;
     margin: auto;
 }
+
 
 
 .map-container{
@@ -13,4 +14,21 @@
     border-radius: 25px;
 }
 
+
+.map-header{
+    text-align: right;
+}
+
+@media (max-width: 425px) {
+   .map-header{
+     text-align: center
+   }
+   .map-container{
+    height: 400px;
+   }
+
+   .map-undertext{
+    display: none;
+   }
+}
 

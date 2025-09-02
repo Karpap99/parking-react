@@ -1,0 +1,97 @@
+.parking-guide{
+    display: flex;
+    margin: 10px 0;
+    justify-content: space-around;
+    gap: 60px;
+    align-items: center;
+    background-color:#1F2B80;
+    color: white;
+    
+}
+
+
+.image-wrapper{
+    position: relative;
+    padding: 200px 300px;
+}
+
+.parking-photo{
+    position: absolute;
+    width: 600px;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.steps{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.steps li{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.steps li h4{
+    margin: 2px;
+}
+
+.underline{
+    height: 2px;
+    background-color: white;
+    width: 200px;
+    margin-left: 45px;
+}
+
+
+.parking-guide-header{
+    text-align: left;
+    margin-bottom: 0;
+}
+
+
+.parking-guide-header-wrapper{
+    max-width: 1440px;
+    margin: auto;
+}
+
+@media (max-width: 425px) {
+    .parking-guide{
+        background-color: transparent;
+        position: relative;
+        color: black;
+        height: 600px;
+        overflow: hidden;
+    }
+
+    .image-wrapper{
+        position: absolute;
+        z-index: -1;
+    }
+    
+    .underline{
+        display: none;
+    }
+    
+
+    .steps li{
+        background-color: white;
+        box-shadow: 2px 5px 5px rgba(0, 0, 0, 0.15);
+        font-size: 13px;
+        width: 155px;
+        text-align: center;
+        border-radius: 5px;
+    }
+
+    .mobileOff{
+        display: none
+    }
+
+    .parking-guide-header{
+    text-align: center  ;}
+}

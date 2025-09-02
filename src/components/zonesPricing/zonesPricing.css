@@ -1,8 +1,8 @@
 .zonecard-grid{
     display: grid;
-    margin: auto;
     grid-gap: 20px;
-    grid-template-columns: auto auto auto;
+    grid-template-columns: repeat(3, 320px);
+    justify-content: center;
     
 }
 
@@ -16,4 +16,18 @@
     font-size: 24px;
     margin: 3px 0px;
     font-weight: 700;
+}
+
+
+@media (max-width: 425px) {
+    .zonecard-grid{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .zonespricing-undertext{
+        display: none;
+    }
+    
 }

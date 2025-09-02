@@ -12,16 +12,12 @@ export const Functions = () => {
         <div className="functions">
             <h2>Оплата паркування у місті Дніпро</h2>
             <div className="functions_cards">
-                <div></div>
                 <FunctionCard name="Оплата паркування" image={img1}></FunctionCard>
                 <FunctionCard name="Купівля абонементів" image={img2}></FunctionCard>
                 <FunctionCard name="Додавання даних авто" image={img3}></FunctionCard>
-                <div></div>
-                <div></div>
                 <FunctionCard name="Перегляд історії паркувань" image={img4}></FunctionCard>
                 <FunctionCard name="Повернення автівки" image={img5}></FunctionCard>
                 <FunctionCard name="Перегляд штрафів" image={img6}></FunctionCard>
-                <div></div>
             </div>
             
         </div>

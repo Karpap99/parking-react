@@ -1,7 +1,26 @@
 .functions_cards{
     display: grid;
-    grid-template-columns: 1fr auto auto auto 1fr;
+    grid-template-columns: repeat(3, 300px);
     grid-gap: 10px;
+    justify-content: center;
+}
+
+.functions h2{
+    margin: 0;
 }
 
 
+@media (max-width:425px) {
+    .functions_cards{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .functions h2{
+        margin: 20px 0
+    }
+    
+}

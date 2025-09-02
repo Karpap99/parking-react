@@ -18,10 +18,17 @@ export const Zonecard = (props: Props) =>{
 
     return(
         <div className="zonecard">
-            <h3>{props.price}₴</h3>
+            <div>
+                <h3>{props.price}₴</h3>
+                <h5 className="zonecard-hours">
+                    година
+                </h5>
+            </div>
             <div className="zonecard-underline"></div>
-            <h4 style={ZoneNameStyle}>{props.name}</h4>
-            <p>{props.description}</p>
+            <div>
+                <h4 style={ZoneNameStyle}>{props.name}</h4>
+                <p>{props.description}</p>
+            </div> 
             <img className="zonecard-back-image" alt="" src={background}></img>
         </div>
     )

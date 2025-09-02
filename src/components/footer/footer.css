@@ -1,0 +1,55 @@
+
+.footer-grid{
+    display: flex;
+    gap: 350px;
+}
+
+.footer-inner-body
+{
+    margin: 20px 10px;
+}
+
+.footer-body{
+    background-color: #D9D9D9;
+    border: 1px solid transparent;
+    border-radius: 15px 15px 0 0;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-header{
+    color: #434343;
+    font-size: 20px;
+}
+
+.footer-contacts-header{
+    font-weight: 400;
+    font-size: 13px;
+}
+.links{
+    text-decoration: underline;
+    line-height: 20px;
+}
+
+.text-margin{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+
+.callendar{
+    line-height: 20px;
+}
+
+.footer-logo{
+    width: 109px;
+}
+
+@media (max-width: 425px) {
+    .footer-grid{
+        flex-direction: column;
+        gap: 20px;
+    }
+}
